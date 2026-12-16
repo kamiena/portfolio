@@ -877,6 +877,8 @@ html:lang(ja) .press-note { display: none; }
 @media (prefers-reduced-motion: reduce) { .profile-chibi img { transition: opacity 0.12s ease; } .profile-chibi.is-on img, .profile-card:hover .profile-chibi img { transform: translateX(-50%); } }
 .profile-name { margin: 18px 0 0; font-family: var(--font-display); font-weight: var(--display-weight); font-size: 40px; line-height: 1.1; }
 .profile-en { margin: 4px 0 0; font-weight: 900; letter-spacing: 0.16em; opacity: 0.65; }
+/* 「かみえな」とひらがなで検索されても見つかるように、読みを本文にも書いておく */
+.profile-kana { display: block; margin-top: 2px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; }
 .profile-role { margin: 14px 0 0; font-weight: 800; font-size: 15px; line-height: 1.7; }
 .profile-card .chips { justify-content: center; margin-top: 14px; }
 .profile-card .chip { font-size: 12px; }
