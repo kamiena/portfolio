@@ -905,5 +905,6 @@
   "m.gh.wp.3": "<strong>Affetto per i personaggi</strong>: Meina è stata adorata, e qualcuno ci ha detto «Voglio quel peluche!». Stavolta non abbiamo potuto vendere il merchandising, quindi stiamo cercando un modo per spedirlo anche all'estero.",
   "m.gh.wp.x": "Leggi il resoconto su X",
   "h.2612.t": "Annunciato Garden Dash, spin-off di Garden Hunt",
-  "h.2612.d": "Un gioco di corse viscido a 8 giocatori ambientato nella festa di Slugnail Village. Le confezioni della ROM alpha saranno in vendita al Comiket invernale C109."
+  "h.2612.d": "Un gioco di corse viscido a 8 giocatori ambientato nella festa di Slugnail Village. Le confezioni della ROM alpha saranno in vendita al Comiket invernale C109.",
+  "ui.devImg": "* Immagine in fase di sviluppo"
 };

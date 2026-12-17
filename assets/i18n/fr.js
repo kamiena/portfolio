@@ -905,5 +905,6 @@
   "m.gh.wp.3": "<strong>De l'amour pour les personnages</strong> : Meina a été adorée, et certains nous ont dit « Je veux cette peluche ! ». Nous n'avons pas pu vendre de goodies cette fois, alors nous cherchons un moyen de les envoyer aussi à l'étranger.",
   "m.gh.wp.x": "Lire le bilan sur X",
   "h.2612.t": "Annonce de Garden Dash, spin-off de Garden Hunt",
-  "h.2612.d": "Un jeu de course gluant à 8 joueurs, situé dans Slugnail Village en pleine fête. Des packs de la ROM alpha seront vendus au Comiket d'hiver C109."
+  "h.2612.d": "Un jeu de course gluant à 8 joueurs, situé dans Slugnail Village en pleine fête. Des packs de la ROM alpha seront vendus au Comiket d'hiver C109.",
+  "ui.devImg": "* Image en cours de développement"
 };

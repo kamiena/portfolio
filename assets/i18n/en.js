@@ -905,5 +905,6 @@
   "m.gh.wp.3": "<strong>Love for the characters</strong>: people adored Meina, and some told us \"I want that plushie!\" We couldn't sell merch this time, so we're looking into ways to deliver it overseas too.",
   "m.gh.wp.x": "Read the wrap-up on X",
   "h.2612.t": "Garden Dash announced, a spin-off of Garden Hunt",
-  "h.2612.d": "A slimy 8-player racing game set in Slugnail Village during its festival. Alpha ROM packages go on sale at Winter Comiket C109."
+  "h.2612.d": "A slimy 8-player racing game set in Slugnail Village during its festival. Alpha ROM packages go on sale at Winter Comiket C109.",
+  "ui.devImg": "* Image from development"
 };

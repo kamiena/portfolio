@@ -504,6 +504,14 @@ button { font: inherit; color: inherit; }
 /* 正方形に近い画像は切らずに全体を表示し、左右は画像の背景と同じ色で埋める（02 Kagane） */
 .work-media--dark { background: #202020; }
 .work-media--dark img { object-fit: contain; }
+/* 開発中の作品の画像に添える「※開発中の画像です」（画像の右下に小さく） */
+.img-note {
+  position: absolute; right: 8px; bottom: 8px; z-index: 2;
+  max-width: calc(100% - 16px); padding: 2px 8px;
+  background: rgba(29, 32, 69, 0.78); color: var(--white);
+  border-radius: 6px; font-size: 11px; font-weight: 700; line-height: 1.5;
+  pointer-events: none;
+}
 
 /* 年・バッジのシールは、キービジュアル（ロゴや顔）に重ならないよう画像の下に置く */
 .work-stickers { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 2px; }

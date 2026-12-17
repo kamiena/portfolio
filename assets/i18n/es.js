@@ -905,5 +905,6 @@
   "m.gh.wp.3": "<strong>Cariño por los personajes</strong>: Meina enamoró a muchos, y algunos nos dijeron «¡Quiero ese peluche!». Esta vez no pudimos vender productos, así que estamos buscando formas de llevarlos también al extranjero.",
   "m.gh.wp.x": "Leer el resumen en X",
   "h.2612.t": "Anunciado Garden Dash, spin-off de Garden Hunt",
-  "h.2612.d": "Un juego de carreras viscoso para 8 corredores ambientado en la fiesta de Slugnail Village. Los paquetes de la ROM alfa se venden en el Comiket de invierno C109."
+  "h.2612.d": "Un juego de carreras viscoso para 8 corredores ambientado en la fiesta de Slugnail Village. Los paquetes de la ROM alfa se venden en el Comiket de invierno C109.",
+  "ui.devImg": "* Imagen en desarrollo"
 };
