@@ -905,5 +905,6 @@
   "m.gh.wp.3": "<strong>Liebe für die Figuren</strong>: Meina wurde sehr ins Herz geschlossen, und manche sagten „Ich will das Plüschtier!“ Diesmal konnten wir keine Merch verkaufen, daher suchen wir nach Wegen, sie auch ins Ausland zu liefern.",
   "m.gh.wp.x": "Rückblick auf X lesen",
   "h.2612.t": "Garden Dash angekündigt, ein Spin-off von Garden Hunt",
-  "h.2612.d": "Ein glitschiges Rennspiel für 8 Läufer, angesiedelt im feiernden Slugnail Village. Alpha-ROM-Pakete gibt es auf dem Winter-Comiket C109."
+  "h.2612.d": "Ein glitschiges Rennspiel für 8 Läufer, angesiedelt im feiernden Slugnail Village. Alpha-ROM-Pakete gibt es auf dem Winter-Comiket C109.",
+  "ui.devImg": "* Bild aus der Entwicklung"
 };
