@@ -906,5 +906,8 @@
   "m.gh.wp.x": "Rückblick auf X lesen",
   "h.2612.t": "Garden Dash angekündigt, ein Spin-off von Garden Hunt",
   "h.2612.d": "Ein glitschiges Rennspiel für 8 Läufer, angesiedelt im feiernden Slugnail Village. Alpha-ROM-Pakete gibt es auf dem Winter-Comiket C109.",
-  "ui.devImg": "* Bild aus der Entwicklung"
+  "ui.devImg": "* Bild aus der Entwicklung",
+  "mh.lets": "Let's Plays der Community",
+  "mh.letsNote": "* Alle Videos sind auf Japanisch",
+  "o.nico": "Niconico"
 };
