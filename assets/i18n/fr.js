@@ -906,5 +906,8 @@
   "m.gh.wp.x": "Lire le bilan sur X",
   "h.2612.t": "Annonce de Garden Dash, spin-off de Garden Hunt",
   "h.2612.d": "Un jeu de course gluant à 8 joueurs, situé dans Slugnail Village en pleine fête. Des packs de la ROM alpha seront vendus au Comiket d'hiver C109.",
-  "ui.devImg": "* Image en cours de développement"
+  "ui.devImg": "* Image en cours de développement",
+  "mh.lets": "Let's play de la communauté",
+  "mh.letsNote": "* Toutes les vidéos sont en japonais",
+  "o.nico": "Niconico"
 };
