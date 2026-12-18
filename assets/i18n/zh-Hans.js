@@ -907,7 +907,7 @@
   "h.2612.t": "公布《花园狩猎》的衍生作品《Garden Dash》",
   "h.2612.d": "以节日气氛热闹的 Slugnail Village 为舞台，8 人一起奔跑的黏滑赛跑游戏。预定在冬季 Comic Market C109 发售 α 版 ROM 包装版。",
   "ui.devImg": "※ 开发中的画面",
-  "mh.lets": "大家的实况",
+  "mh.lets": "感谢大家的游戏实况！",
   "mh.letsNote": "※ 实况视频均为日语",
   "o.nico": "niconico 动画"
 };

@@ -907,7 +907,7 @@
   "h.2612.t": "Anunciado Garden Dash, spin-off de Garden Hunt",
   "h.2612.d": "Un juego de carreras viscoso para 8 corredores ambientado en la fiesta de Slugnail Village. Los paquetes de la ROM alfa se venden en el Comiket de invierno C109.",
   "ui.devImg": "* Imagen en desarrollo",
-  "mh.lets": "Gameplays de la comunidad",
+  "mh.lets": "¡Gracias por vuestros gameplays!",
   "mh.letsNote": "* Todos los vídeos están en japonés",
   "o.nico": "Niconico"
 };

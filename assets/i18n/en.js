@@ -907,7 +907,7 @@
   "h.2612.t": "Garden Dash announced, a spin-off of Garden Hunt",
   "h.2612.d": "A slimy 8-player racing game set in Slugnail Village during its festival. Alpha ROM packages go on sale at Winter Comiket C109.",
   "ui.devImg": "* Image from development",
-  "mh.lets": "Let's Plays by players",
+  "mh.lets": "Thank you for your Let's Plays!",
   "mh.letsNote": "* All videos are in Japanese",
   "o.nico": "Niconico"
 };
