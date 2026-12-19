@@ -3,7 +3,7 @@
 インディーゲームクリエイター **カミエナ（KamiEna）** のポートフォリオサイトです。
 フレームワークなしの静的サイト（HTML / CSS / JavaScript）なので、そのまま GitHub Pages で公開できます。
 
-公開URL：https://kamiena.github.io/portfolio/
+公開URL：https://kamiena.com/
 
 ## ファイル構成
 
@@ -32,7 +32,7 @@ python3 -m http.server 8000
 
 - **表示される言語の決まり方**：URL の `?lang=xx` → 前回選んだ言語 → ブラウザの言語 → 対応外なら英語（検索エンジンのクローラーには日本語）
 - 右上の 🌐 ボタンかフッターの言語リンクで切り替えられます。選んだ言語は記憶されます。
-- 各言語のURL：`https://kamiena.github.io/portfolio/?lang=en` のように `?lang=` を付けるだけ
+- 各言語のURL：`https://kamiena.com/?lang=en` のように `?lang=` を付けるだけ
   （`en` `zh-Hans` `zh-Hant` `ko` `fr` `de` `es` `it`。日本語は付けなくてOK）
 - 作品詳細への直リンクと組み合わせることもできます：`…/?lang=fr#work-garden-hunt`
 
@@ -57,7 +57,7 @@ python3 -m http.server 8000
 - `sitemap.xml`（ページ一覧。Google Search Console で送信する）
 
 Google Search Console（https://search.google.com/search-console）での手順：
-1. 「URL プレフィックス」で `https://kamiena.github.io/portfolio/` を登録
+1. 「URL プレフィックス」で `https://kamiena.com/` を登録
 2. 所有権の確認は「HTML タグ」。表示された `<meta name="google-site-verification" ...>` を `index.html` の `<head>` に入れて公開してから「確認」
 3. 「サイトマップ」に `sitemap.xml` を入力して送信
 4. 「URL 検査」でトップページを調べ、「インデックス登録をリクエスト」
@@ -66,7 +66,7 @@ Google Search Console（https://search.google.com/search-console）での手順�
 
 1. GitHub のリポジトリ → **Settings → Pages**
 2. Source を **Deploy from a branch**、Branch を `main` / `/ (root)` にして保存
-3. `main` に変更が入ると、数分で `https://kamiena.github.io/portfolio/` に反映されます
+3. `main` に変更が入ると、数分で `https://kamiena.com/` に反映されます
 
 独自ドメインなど別の URL で公開する場合は、`index.html` の `og:url` / `og:image` / `hreflang` / JSON-LD 内の URL を書き換えてください。
 シェア画像（`ogp.jpg`）を差し替えたときは、`og:image` の末尾の `?v=日付` も変えると SNS 側のキャッシュが更新されやすくなります。
@@ -202,7 +202,7 @@ ACTIVITY の「PHOTO ART」を押すと、写真の一覧（詳細ウィンド�
 
 ## 情報の出典
 
-- クレアクラン公式HP（カミエナのページ）: https://kamiena.github.io/CreaClan/#about
+- クレアクラン公式HP（カミエナのページ）: https://creaclan.kamiena.com/#about
 - X（@KamiEna_Game）のポスト
-- GameArtPRJ CÔGEIMU 公式サイト: https://kamiena.github.io/cogeimu/
+- GameArtPRJ CÔGEIMU 公式サイト: https://cogeimu.kamiena.com/
 - 各作品の Steam ストアページ、掲載記事・番組（サイト内の「MEDIA」と各作品の「掲載メディア」を参照）
