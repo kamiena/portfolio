@@ -50,8 +50,8 @@
   "filter.art": "Kunst & AR",
 
   "w.gh.badge": "Im TV!",
-  "w.gh.type": "STEAM / NumeNume × Fangen-Action",
-  "w.gh.catch": "Pass auf an den Ecken…! Das Slugnail-Mädchen Meina flitzt durch ein Gartenlabyrinth – Dot-eat-Action NumeNume × Fangen.",
+  "w.gh.type": "STEAM / NumeNume-3D-Action im Dot‑eat‑Stil",
+  "w.gh.catch": "Pass auf an den Ecken…! Das Slugnail-Mädchen Meina flitzt durch ein Gartenlabyrinth – eine völlig neue NumeNume-3D-Action im Dot-eat-Stil.",
   "c.yen500": "500 ¥",
   "c.lang9": "9 Sprachen",
   "c.voice": "Komplett japanisch vertont",
@@ -265,7 +265,6 @@
   "dt.events": "Gezeigt auf",
   "dt.featured": "Vorgestellt bei",
   "c.dotEat": "Dot-eat-Stil",
-  "c.tag": "Fangen",
   "c.card": "Kartenspiel",
   "c.tankin": "Tankin-Treibarbeit",
   "c.exhibit": "Ausstellungswerk",
@@ -274,11 +273,11 @@
 
   "m.gh.award": "Vorgestellt in „Kaiwai Hole“ auf BS Fuji – gespielt im Studio von Haruna Kondo",
   "m.gh.catch": "Pass auf an den Ecken…<br>Du willst es immer wieder versuchen!",
-  "m.gh.p1": "Steuere Meina, ein Slugnail-Mädchen, durch ein Gartenlabyrinth aus Hecken und Mauern und fange Slimes – <strong>Dot-eat-Action NumeNume × Fangen</strong>.",
+  "m.gh.p1": "Steuere Meina, ein Slugnail-Mädchen, durch ein Gartenlabyrinth aus Hecken und Mauern und fange Slimes – <strong>eine völlig neue NumeNume-3D-Action im Dot-eat-Stil</strong>.",
   "m.gh.p2": "Der Schlüssel sind die Numeri Trails, die du, Gegner und Slimes hinterlassen: Gleite darauf, um Tempo aufzunehmen, oder folge ihnen wie Fußspuren, um Slimes aufzuspüren. Setzt du den NumeNume Dash – einen schnellen Gleitmove, der Feuchtigkeit verbraucht – zum Fangen oder zur Flucht ein? Die Spannung, was hinter der nächsten Ecke wartet, macht süchtig.",
   "m.gh.story": "Als Meina von einem Ausflug zurückkehrt, sind alle in Slugnail Village von Lolidium Slimes befallen!? Laut Obaba, der Einzigen, die unversehrt blieb, braucht man blaue Pure Slimes als Zutaten, um alle zurückzuverwandeln. Um sie zu sammeln, macht sich Meina auf in den Garten…",
   "m.gh.release": "16. Januar 2026 (Steam)<br>31. Dezember 2025: Box-Edition vorab erhältlich (Comic Market 107)",
-  "m.gh.genre": "Dot-eat-Action NumeNume × Fangen",
+  "m.gh.genre": "NumeNume-3D-Action im Dot-eat-Stil",
   "m.gh.platform": "Steam (PC)",
   "m.gh.lang": "Japanisch (vollständig vertont + Untertitel) / Englisch, Französisch, Italienisch, Deutsch, Spanisch, Chinesisch (vereinfacht & traditionell), Koreanisch (Untertitel)",
   "m.gh.dev": "CREA CLAN",
@@ -909,5 +908,6 @@
   "ui.devImg": "* Bild aus der Entwicklung",
   "mh.lets": "Danke für eure Let's Plays!",
   "mh.letsNote": "* Alle Videos sind auf Japanisch",
-  "o.nico": "Niconico"
+  "o.nico": "Niconico",
+  "c.3d": "3D-Action"
 };

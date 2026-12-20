@@ -50,8 +50,8 @@
   "filter.art": "아트·AR",
 
   "w.gh.badge": "TV에서 소개!",
-  "w.gh.type": "STEAM / NumeNume×술래잡기 액션",
-  "w.gh.catch": "모퉁이를 조심해…! 달팽이 소녀 ‘Meina’가 정원 미로를 누비는 도트-잇풍 NumeNume×술래잡기 액션.",
+  "w.gh.type": "STEAM / 도트-잇풍 NumeNume 3D 액션",
+  "w.gh.catch": "모퉁이를 조심해…! 달팽이 소녀 ‘Meina’가 정원 미로를 누비는, 완전히 새로운 도트-잇풍 NumeNume 3D 액션.",
   "c.yen500": "500엔",
   "c.lang9": "9개 언어 지원",
   "c.voice": "일본어 풀 보이스",
@@ -265,7 +265,6 @@
   "dt.events": "출전",
   "dt.featured": "소개",
   "c.dotEat": "도트-잇풍",
-  "c.tag": "술래잡기",
   "c.card": "카드 게임",
   "c.tankin": "단금",
   "c.exhibit": "전시 작품",
@@ -274,11 +273,11 @@
 
   "m.gh.award": "BS후지 『카이와이 홀』에서 소개! 스튜디오에서 곤도 하루나 씨가 플레이",
   "m.gh.catch": "모퉁이를 조심해…<br>몇 번이고 다시 도전하고 싶어져!",
-  "m.gh.p1": "달팽이 소녀 ‘Meina’를 조작해, 생울타리와 벽으로 둘러싸인 정원 미로를 누비며 슬라임을 잡는 <strong>도트-잇풍 NumeNume×술래잡기 액션</strong>.",
+  "m.gh.p1": "달팽이 소녀 ‘Meina’를 조작해, 생울타리와 벽으로 둘러싸인 정원 미로를 누비며 슬라임을 잡는 <strong>완전히 새로운 도트-잇풍 NumeNume 3D 액션 게임</strong>.",
   "m.gh.p2": "자신과 적, 슬라임이 지나간 뒤 남는 ‘Numeri Trails’가 공략의 열쇠. 미끄러지며 속도를 올리거나, 발자국을 따라 슬라임의 위치를 추적하거나. 수분을 소모하는 고속 이동 ‘NumeNume Dash’를 포획에 쓸지 도주에 쓸지――모퉁이 너머의 두근거림에 푹 빠지게 돼요.",
   "m.gh.story": "Meina가 외출에서 돌아오자, Slugnail Village의 모두가 Lolidium Slimes에게 기생당해 있었다!? 유일하게 무사했던 Obaba의 말에 따르면, 모두를 원래대로 되돌리려면 재료로 파란 Pure Slimes가 필요하다고 한다. 재료를 모으기 위해 Meina는 정원으로 향하는데……",
   "m.gh.release": "2026년 1월 16일(Steam)<br>2025년 12월 31일 패키지판 선행 판매(C107)",
-  "m.gh.genre": "도트-잇풍 NumeNume×술래잡기 액션",
+  "m.gh.genre": "도트-잇풍 NumeNume 3D 액션",
   "m.gh.platform": "Steam(PC)",
   "m.gh.lang": "일본어(풀 보이스＋자막)／영어·프랑스어·이탈리아어·독일어·스페인어·중국어(간체·번체)·한국어(자막)",
   "m.gh.dev": "CREA CLAN",
@@ -909,5 +908,6 @@
   "ui.devImg": "※ 개발 중인 이미지입니다",
   "mh.lets": "게임 실황 감사합니다!",
   "mh.letsNote": "※ 실황 영상은 모두 일본어입니다",
-  "o.nico": "니코니코 동화"
+  "o.nico": "니코니코 동화",
+  "c.3d": "3D 액션"
 };

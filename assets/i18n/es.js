@@ -50,8 +50,8 @@
   "filter.art": "Arte y AR",
 
   "w.gh.badge": "¡Salió en la tele!",
-  "w.gh.type": "STEAM / Acción NumeNume × pilla-pilla",
-  "w.gh.catch": "¡Cuidado en las esquinas…! Meina, una chica Slugnail, recorre un laberinto de jardín en esta acción estilo dot-eat NumeNume × pilla-pilla.",
+  "w.gh.type": "STEAM / Acción 3D NumeNume estilo dot‑eat",
+  "w.gh.catch": "¡Cuidado en las esquinas…! Meina, una chica Slugnail, recorre un laberinto de jardín en esta acción 3D NumeNume estilo dot-eat totalmente nueva.",
   "c.yen500": "500 ¥",
   "c.lang9": "9 idiomas",
   "c.voice": "Doblaje completo en japonés",
@@ -265,7 +265,6 @@
   "dt.events": "Expuesto en",
   "dt.featured": "Presentado en",
   "c.dotEat": "Estilo dot-eat",
-  "c.tag": "Pilla-pilla",
   "c.card": "Juego de cartas",
   "c.tankin": "Tankin (metal martillado)",
   "c.exhibit": "Obra expositiva",
@@ -274,11 +273,11 @@
 
   "m.gh.award": "Presentado en «Kaiwai Hole» de BS Fuji — Haruna Kondo lo jugó en el plató",
   "m.gh.catch": "Cuidado en las esquinas…<br>¡Te dan ganas de reintentarlo una y otra vez!",
-  "m.gh.p1": "Controla a Meina, una chica Slugnail, y corre por un laberinto de jardín rodeado de setos y muros para atrapar slimes: una <strong>acción estilo dot-eat NumeNume × pilla-pilla</strong>.",
+  "m.gh.p1": "Controla a Meina, una chica Slugnail, y corre por un laberinto de jardín rodeado de setos y muros para atrapar slimes: una <strong>acción 3D NumeNume estilo dot-eat totalmente nueva</strong>.",
   "m.gh.p2": "La clave son los Numeri Trails que dejáis tú, los enemigos y los slimes: deslízate sobre ellos para ganar velocidad o síguelos como huellas para dar con los slimes. ¿Usarás el NumeNume Dash —un deslizamiento rápido que consume humedad— para atrapar o para huir? La emoción de lo que hay tras la siguiente esquina engancha.",
   "m.gh.story": "Cuando Meina vuelve de un paseo, ¡todos en Slugnail Village han sido parasitados por Lolidium Slimes! Según Obaba, la única que salió ilesa, para devolverlos a la normalidad se necesitan Pure Slimes azules como materiales. Para reunirlos, Meina se dirige al jardín…",
   "m.gh.release": "16 de enero de 2026 (Steam)<br>31 de diciembre de 2025: edición física anticipada (Comic Market 107)",
-  "m.gh.genre": "Acción estilo dot-eat NumeNume × pilla-pilla",
+  "m.gh.genre": "Acción 3D NumeNume estilo dot-eat",
   "m.gh.platform": "Steam (PC)",
   "m.gh.lang": "Japonés (doblaje completo + subtítulos) / inglés, francés, italiano, alemán, español, chino (simplificado y tradicional) y coreano (subtítulos)",
   "m.gh.dev": "CREA CLAN",
@@ -909,5 +908,6 @@
   "ui.devImg": "* Imagen en desarrollo",
   "mh.lets": "¡Gracias por vuestros gameplays!",
   "mh.letsNote": "* Todos los vídeos están en japonés",
-  "o.nico": "Niconico"
+  "o.nico": "Niconico",
+  "c.3d": "Acción 3D"
 };

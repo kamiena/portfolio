@@ -50,8 +50,8 @@
   "filter.art": "Art & AR",
 
   "w.gh.badge": "Featured on TV!",
-  "w.gh.type": "STEAM / NumeNume × tag action",
-  "w.gh.catch": "Watch out at the corners…! Meina, a Slugnail girl, races through a garden maze in this dot-eat–style NumeNume × tag-action game.",
+  "w.gh.type": "STEAM / Dot‑eat–style NumeNume 3D action",
+  "w.gh.catch": "Watch out at the corners…! Meina, a Slugnail girl, races through a garden maze in this all-new dot-eat–style NumeNume 3D action game.",
   "c.yen500": "¥500",
   "c.lang9": "9 languages",
   "c.voice": "Full Japanese voice",
@@ -265,7 +265,6 @@
   "dt.events": "Shown at",
   "dt.featured": "Featured on",
   "c.dotEat": "Dot-eat style",
-  "c.tag": "Tag",
   "c.card": "Card game",
   "c.tankin": "Tankin metalwork",
   "c.exhibit": "Exhibition piece",
@@ -274,11 +273,11 @@
 
   "m.gh.award": "Featured on BS Fuji's “Kaiwai Hole” — played in the studio by Haruna Kondo",
   "m.gh.catch": "Watch out at the corners…<br>You'll want to retry again and again!",
-  "m.gh.p1": "Play as Meina, a Slugnail girl, and race through a garden maze of hedges and walls to catch slimes in this <strong>dot-eat–style NumeNume × tag-action game</strong>.",
+  "m.gh.p1": "Play as Meina, a Slugnail girl, and race through a garden maze of hedges and walls to catch slimes in this <strong>all-new dot-eat–style NumeNume 3D action game</strong>.",
   "m.gh.p2": "The key is the Numeri Trails left behind by you, enemies and slimes: slide along them to pick up speed, or follow them like footprints to track down slimes. Use your NumeNume Dash — a high-speed slide that costs moisture — to catch slimes or to escape. The thrill of what's around the next corner is addictive.",
   "m.gh.story": "When Meina returns from an outing, she finds everyone in Slugnail Village possessed by Lolidium Slimes!? According to Obaba, the only one left unharmed, blue Pure Slimes are needed to bring everyone back. To gather them, Meina heads into the garden…",
   "m.gh.release": "January 16, 2026 (Steam)<br>December 31, 2025: package edition released early (Comic Market 107)",
-  "m.gh.genre": "Dot-eat–style NumeNume × tag action",
+  "m.gh.genre": "Dot-eat–style NumeNume 3D action",
   "m.gh.platform": "Steam (PC)",
   "m.gh.lang": "Japanese (full voice + subtitles) / English, French, Italian, German, Spanish, Chinese (Simplified & Traditional), Korean (subtitles)",
   "m.gh.dev": "CREA CLAN",
@@ -909,5 +908,6 @@
   "ui.devImg": "* Image from development",
   "mh.lets": "Thank you for your Let's Plays!",
   "mh.letsNote": "* All videos are in Japanese",
-  "o.nico": "Niconico"
+  "o.nico": "Niconico",
+  "c.3d": "3D action"
 };

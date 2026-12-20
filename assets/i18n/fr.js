@@ -50,8 +50,8 @@
   "filter.art": "Art & AR",
 
   "w.gh.badge": "Vu à la télé !",
-  "w.gh.type": "STEAM / Action NumeNume × jeu du chat",
-  "w.gh.catch": "Attention aux virages… ! Meina, une jeune Slugnail, file à travers un labyrinthe de jardin dans ce jeu d'action NumeNume × jeu du chat façon dot-eat.",
+  "w.gh.type": "STEAM / Action 3D NumeNume façon dot‑eat",
+  "w.gh.catch": "Attention aux virages… ! Meina, une jeune Slugnail, file à travers un labyrinthe de jardin dans ce jeu d'action 3D NumeNume façon dot-eat d'un genre nouveau.",
   "c.yen500": "500 ¥",
   "c.lang9": "9 langues",
   "c.voice": "Doublage japonais intégral",
@@ -265,7 +265,6 @@
   "dt.events": "Présenté à",
   "dt.featured": "Présenté dans",
   "c.dotEat": "Façon dot-eat",
-  "c.tag": "Jeu du chat",
   "c.card": "Jeu de cartes",
   "c.tankin": "Tankin (métal martelé)",
   "c.exhibit": "Œuvre d'exposition",
@@ -274,11 +273,11 @@
 
   "m.gh.award": "Présenté dans « Kaiwai Hole » sur BS Fuji — Haruna Kondo y a joué en studio",
   "m.gh.catch": "Attention aux virages…<br>On a envie de réessayer encore et encore !",
-  "m.gh.p1": "Incarnez Meina, une jeune Slugnail, et foncez dans un labyrinthe de jardin bordé de haies et de murs pour attraper des slimes : un <strong>jeu d'action NumeNume × jeu du chat façon dot-eat</strong>.",
+  "m.gh.p1": "Incarnez Meina, une jeune Slugnail, et foncez dans un labyrinthe de jardin bordé de haies et de murs pour attraper des slimes : un <strong>jeu d'action 3D NumeNume façon dot-eat d'un genre nouveau</strong>.",
   "m.gh.p2": "La clé, ce sont les Numeri Trails laissées derrière vous, les ennemis et les slimes : glissez dessus pour prendre de la vitesse, ou suivez-les comme des empreintes pour retrouver les slimes. Utiliserez-vous le NumeNume Dash — une glissade rapide qui consomme de l'humidité — pour attraper ou pour fuir ? Le frisson de ce qui vous attend après le virage est addictif.",
   "m.gh.story": "Quand Meina rentre de promenade, tous les habitants de Slugnail Village ont été parasités par des Lolidium Slimes !? D'après Obaba, la seule épargnée, il faut des Pure Slimes bleus comme ingrédients pour les rendre à leur état normal. Pour les réunir, Meina se dirige vers le jardin…",
   "m.gh.release": "16 janvier 2026 (Steam)<br>31 décembre 2025 : sortie anticipée en édition boîte (Comic Market 107)",
-  "m.gh.genre": "Action NumeNume × jeu du chat façon dot-eat",
+  "m.gh.genre": "Action 3D NumeNume façon dot-eat",
   "m.gh.platform": "Steam (PC)",
   "m.gh.lang": "Japonais (doublage intégral + sous-titres) / anglais, français, italien, allemand, espagnol, chinois (simplifié et traditionnel), coréen (sous-titres)",
   "m.gh.dev": "CREA CLAN",
@@ -909,5 +908,6 @@
   "ui.devImg": "* Image en cours de développement",
   "mh.lets": "Merci pour vos let's play !",
   "mh.letsNote": "* Toutes les vidéos sont en japonais",
-  "o.nico": "Niconico"
+  "o.nico": "Niconico",
+  "c.3d": "Action 3D"
 };
