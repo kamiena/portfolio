@@ -50,8 +50,8 @@
   "filter.art": "艺术・AR",
 
   "w.gh.badge": "上电视啦！",
-  "w.gh.type": "STEAM / NumeNume×捉迷藏动作",
-  "w.gh.catch": "转角要小心……！滑蜗少女 Meina 在庭园迷宫中奔跑穿梭——点点吞食风 NumeNume×捉迷藏动作游戏。",
+  "w.gh.type": "STEAM / 点点吞食风 NumeNume 3D 动作",
+  "w.gh.catch": "转角要小心……！滑蜗少女 Meina 在庭园迷宫中奔跑穿梭——全新的点点吞食风 NumeNume 3D 动作游戏。",
   "c.yen500": "500日元",
   "c.lang9": "支持9种语言",
   "c.voice": "日语全语音",
@@ -265,7 +265,6 @@
   "dt.events": "参展",
   "dt.featured": "介绍",
   "c.dotEat": "点点吞食风",
-  "c.tag": "捉迷藏",
   "c.card": "卡牌游戏",
   "c.tankin": "锻金",
   "c.exhibit": "展出作品",
@@ -274,11 +273,11 @@
 
   "m.gh.award": "登上 BS富士《界隈ほーる》！近藤春菜在演播室试玩",
   "m.gh.catch": "转角要小心……<br>让人忍不住一再重试！",
-  "m.gh.p1": "操控滑蜗少女 Meina，在被树篱和墙壁环绕的庭园迷宫中奔跑，捕捉史莱姆——<strong>点点吞食风 NumeNume×捉迷藏动作游戏</strong>。",
+  "m.gh.p1": "操控滑蜗少女 Meina，在被树篱和墙壁环绕的庭园迷宫中奔跑，捕捉史莱姆——<strong>全新的点点吞食风 NumeNume 3D 动作游戏</strong>。",
   "m.gh.p2": "自己、敌人和史莱姆经过后留下的 Numeri Trails 是攻略的关键：可以借它滑行加速，也可以把它当作足迹，追踪史莱姆的去向。会消耗水分的高速移动“NumeNume Dash”，是用来捕捉，还是留着逃跑？转角另一边的心跳感，让人欲罢不能。",
   "m.gh.story": "Meina 外出归来时，发现 Slugnail Village 的大家竟然都被 Lolidium Slimes 寄生了！？据唯一安然无恙的 Obaba 所说，要让大家恢复原状，需要蓝色的 Pure Slimes 作为材料。为了收集材料，Meina 前往庭园……",
   "m.gh.release": "2026年1月16日（Steam）<br>2025年12月31日 抢先推出实体版（C107）",
-  "m.gh.genre": "点点吞食风 NumeNume×捉迷藏动作",
+  "m.gh.genre": "点点吞食风 NumeNume 3D 动作",
   "m.gh.platform": "Steam（PC）",
   "m.gh.lang": "日语（全语音＋字幕）／英语、法语、意大利语、德语、西班牙语、中文（简体・繁体）、韩语（字幕）",
   "m.gh.dev": "CREA CLAN",
@@ -909,5 +908,6 @@
   "ui.devImg": "※ 开发中的画面",
   "mh.lets": "感谢大家的游戏实况！",
   "mh.letsNote": "※ 实况视频均为日语",
-  "o.nico": "niconico 动画"
+  "o.nico": "niconico 动画",
+  "c.3d": "3D动作"
 };

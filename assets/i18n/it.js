@@ -50,8 +50,8 @@
   "filter.art": "Arte e AR",
 
   "w.gh.badge": "Visto in TV!",
-  "w.gh.type": "STEAM / Azione NumeNume × acchiapparella",
-  "w.gh.catch": "Attenta agli angoli…! Meina, una ragazza Slugnail, sfreccia in un labirinto-giardino in questa azione dot-eat NumeNume × acchiapparella.",
+  "w.gh.type": "STEAM / Azione 3D NumeNume stile dot‑eat",
+  "w.gh.catch": "Attenta agli angoli…! Meina, una ragazza Slugnail, sfreccia in un labirinto-giardino in questa azione 3D NumeNume in stile dot-eat tutta nuova.",
   "c.yen500": "500 ¥",
   "c.lang9": "9 lingue",
   "c.voice": "Doppiaggio completo in giapponese",
@@ -265,7 +265,6 @@
   "dt.events": "Esposto a",
   "dt.featured": "Presentato in",
   "c.dotEat": "Stile dot-eat",
-  "c.tag": "Acchiapparella",
   "c.card": "Gioco di carte",
   "c.tankin": "Tankin (metallo martellato)",
   "c.exhibit": "Opera da esposizione",
@@ -274,11 +273,11 @@
 
   "m.gh.award": "Presentato in “Kaiwai Hole” su BS Fuji — giocato in studio da Haruna Kondo",
   "m.gh.catch": "Attenta agli angoli…<br>Vorrai riprovare ancora e ancora!",
-  "m.gh.p1": "Guida Meina, una ragazza Slugnail, attraverso un labirinto-giardino di siepi e muri per catturare gli slime: un'<strong>azione dot-eat NumeNume × acchiapparella</strong>.",
+  "m.gh.p1": "Guida Meina, una ragazza Slugnail, attraverso un labirinto-giardino di siepi e muri per catturare gli slime: un'<strong>azione 3D NumeNume in stile dot-eat tutta nuova</strong>.",
   "m.gh.p2": "La chiave sono le Numeri Trails lasciate da te, dai nemici e dagli slime: scivolaci sopra per prendere velocità, oppure seguile come impronte per scovare gli slime. Userai il NumeNume Dash — uno scatto scivolato che consuma umidità — per catturare o per fuggire? Il brivido di cosa c'è dietro il prossimo angolo crea dipendenza.",
   "m.gh.story": "Quando Meina torna dalla sua passeggiata, scopre che tutti a Slugnail Village sono stati infestati dai Lolidium Slimes!? Secondo Obaba, l'unica rimasta illesa, per riportare tutti alla normalità servono Pure Slime blu come ingredienti. Per raccoglierli, Meina si dirige verso il giardino…",
   "m.gh.release": "16 gennaio 2026 (Steam)<br>31 dicembre 2025: edizione fisica in anteprima (Comic Market 107)",
-  "m.gh.genre": "Azione dot-eat NumeNume × acchiapparella",
+  "m.gh.genre": "Azione 3D NumeNume stile dot-eat",
   "m.gh.platform": "Steam (PC)",
   "m.gh.lang": "Giapponese (doppiaggio completo + sottotitoli) / inglese, francese, italiano, tedesco, spagnolo, cinese (semplificato e tradizionale), coreano (sottotitoli)",
   "m.gh.dev": "CREA CLAN",
@@ -909,5 +908,6 @@
   "ui.devImg": "* Immagine in fase di sviluppo",
   "mh.lets": "Grazie per i vostri gameplay!",
   "mh.letsNote": "* Tutti i video sono in giapponese",
-  "o.nico": "Niconico"
+  "o.nico": "Niconico",
+  "c.3d": "Azione 3D"
 };
