@@ -876,8 +876,6 @@
   "w.gd.catch": "《花园狩猎》的续作！在节日气氛热闹的 Slugnail Village，8 人一起奔跑的黏滑赛跑。",
   "c.race8": "8人赛跑",
   "c.c109alpha": "C109 推出α版",
-  "gd.alt.0": "开发中的《Garden Dash》比赛画面：在留有 Numeri Trails 的赛道上奔跑的滑蜗们",
-  "gd.alt.1": "《Garden Dash》主视觉：和史莱姆一起奔跑的 Meina",
   "m.gd.news": "将在冬季 Comic Market C109 发售 α 版 ROM 包装版！",
   "m.gd.newsWhen": "2026.12.30（第2天）／东区 A-39ab",
   "m.gd.catch": "这次大家一起<br>NumeNume Dash！",
@@ -909,5 +907,12 @@
   "mh.letsNote": "※ 实况视频均为日语",
   "o.nico": "niconico 动画",
   "c.3d": "3D动作",
-  "c.sequel": "续作"
+  "c.sequel": "续作",
+  "gd.alt.kv": "《Garden Dash》主视觉：和史莱姆一起奔跑的 Meina",
+  "gd.alt.online": "在线上聚集的不同颜色的滑蜗们，中间是 Meina",
+  "gd.alt.start": "站在起跑线上的 8 只滑蜗，以及飞舞的彩纸",
+  "gd.alt.slime": "赛道上的 Pure Slime，以及从后方跑来的滑蜗",
+  "gd.alt.goal": "以第 1 名冲线的瞬间：“GOAL!”字样与彩纸",
+  "gd.alt.sunset": "被夕阳染红的赛道",
+  "gd.alt.moon": "挂着巨大月亮的夜晚港口赛道"
 };

@@ -512,6 +512,7 @@ button { font: inherit; color: inherit; }
   border-radius: 6px; font-size: 11px; font-weight: 700; line-height: 1.5;
   pointer-events: none;
 }
+.img-note[hidden] { display: none; }
 
 /* 年・バッジのシールは、キービジュアル（ロゴや顔）に重ならないよう画像の下に置く */
 .work-stickers { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 2px; }

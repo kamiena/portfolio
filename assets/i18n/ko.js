@@ -876,8 +876,6 @@
   "w.gd.catch": "『가든 헌트』의 후속작! 축제로 들썩이는 Slugnail Village에서 8명이 달리는 미끌미끌한 달리기 레이스.",
   "c.race8": "8인 레이스",
   "c.c109alpha": "C109에서 알파판",
-  "gd.alt.0": "개발 중인 『가든 대시』의 레이스 화면. Numeri Trails가 남은 코스를 달리는 달팽이들",
-  "gd.alt.1": "『가든 대시』 키 비주얼. 슬라임들과 달리는 Meina",
   "m.gd.news": "겨울 코미케 C109에서 알파판 ROM 패키지 판매 예정!",
   "m.gd.newsWhen": "2026.12.30(2일 차) / 동지구 A-39ab",
   "m.gd.catch": "이번엔 다 함께<br>NumeNume Dash!",
@@ -909,5 +907,12 @@
   "mh.letsNote": "※ 실황 영상은 모두 일본어입니다",
   "o.nico": "니코니코 동화",
   "c.3d": "3D 액션",
-  "c.sequel": "후속작"
+  "c.sequel": "후속작",
+  "gd.alt.kv": "『가든 대시』 키 비주얼. 슬라임들과 달리는 Meina",
+  "gd.alt.online": "온라인으로 모인 색깔이 다른 달팽이들. 가운데가 Meina",
+  "gd.alt.start": "출발선에 늘어선 8명의 달팽이와 흩날리는 종이 꽃가루",
+  "gd.alt.slime": "코스 위의 Pure Slime과, 뒤에서 달려오는 달팽이",
+  "gd.alt.goal": "1위로 골인한 순간. “GOAL!” 글자와 종이 꽃가루",
+  "gd.alt.sunset": "노을로 물든 코스",
+  "gd.alt.moon": "커다란 달이 뜬 밤의 항구 코스"
 };

@@ -436,6 +436,9 @@
         main.src = thumb.dataset.src;
         if (bg) bg.src = thumb.dataset.src;
         thumbs.forEach((x) => x.setAttribute('aria-current', String(x === thumb)));
+        // 「※開発中の画像です」は、開発中のスクリーンショット（data-dev-img）のときだけ出す。完成したキービジュアルには出さない
+        const note = $('.wm-stage .img-note', dialog);
+        if (note) note.hidden = !thumb.hasAttribute('data-dev-img');
         syncAlt();
       });
     });

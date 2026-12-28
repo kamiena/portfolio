@@ -876,8 +876,6 @@
   "w.gd.catch": "The sequel to Garden Hunt! An 8-player slimy footrace through Slugnail Village in the middle of its festival.",
   "c.race8": "8-player race",
   "c.c109alpha": "Alpha at C109",
-  "gd.alt.0": "Garden Dash in development: slugnails racing along a course covered in Numeri Trails",
-  "gd.alt.1": "Garden Dash key visual: Meina running with slimes",
   "m.gd.news": "Alpha ROM packages on sale at Winter Comiket C109!",
   "m.gd.newsWhen": "Dec 30, 2026 (day 2) / East A-39ab",
   "m.gd.catch": "This time, everyone<br>does the NumeNume Dash!",
@@ -909,5 +907,12 @@
   "mh.letsNote": "* All videos are in Japanese",
   "o.nico": "Niconico",
   "c.3d": "3D action",
-  "c.sequel": "Sequel"
+  "c.sequel": "Sequel",
+  "gd.alt.kv": "Garden Dash key visual: Meina running with slimes",
+  "gd.alt.online": "Slugnails in different colors gathered online, with Meina in the middle",
+  "gd.alt.start": "Eight slugnails lined up at the start, with confetti in the air",
+  "gd.alt.slime": "A Pure Slime on the course, with a slugnail running in from behind",
+  "gd.alt.goal": "Crossing the line in 1st place: \"GOAL!\" and confetti",
+  "gd.alt.sunset": "A course glowing in the sunset",
+  "gd.alt.moon": "A night harbor course under a huge moon"
 };
