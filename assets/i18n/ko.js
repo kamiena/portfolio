@@ -925,5 +925,6 @@
   "ev.osaka.more": "출전 작품 목록 보기",
   "goods.book.name": "Garden Hunt Secret Note",
   "goods.book.desc": "『가든 헌트』의 개발 비화를 정리한 생애 첫 동인지. 코믹 마켓 109에서 배포했어요.",
-  "p.cg.22": "「Anima Ludens(아니마 루덴스)」전 리포트. 현대 미술과 인디 게임의 융합으로 예술과 생명의 모습을 재정의하다"
+  "p.cg.22": "「Anima Ludens(아니마 루덴스)」전 리포트. 현대 미술과 인디 게임의 융합으로 예술과 생명의 모습을 재정의하다",
+  "l.gdsite.t": "『가든 대시』 공식 사이트"
 };

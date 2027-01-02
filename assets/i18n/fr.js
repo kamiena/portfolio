@@ -925,5 +925,6 @@
   "ev.osaka.more": "Voir la liste des exposants",
   "goods.book.name": "Garden Hunt Secret Note",
   "goods.book.desc": "Mon premier doujinshi, qui rassemble des anecdotes sur le développement de Garden Hunt. Proposé au Comic Market 109.",
-  "p.cg.22": "Compte rendu de l'exposition « Anima Ludens » : redéfinir l'art et la vie en mêlant art contemporain et jeux indés"
+  "p.cg.22": "Compte rendu de l'exposition « Anima Ludens » : redéfinir l'art et la vie en mêlant art contemporain et jeux indés",
+  "l.gdsite.t": "Site officiel de Garden Dash"
 };
