@@ -925,5 +925,6 @@
   "ev.osaka.more": "查看参展作品一览",
   "goods.book.name": "Garden Hunt Secret Note",
   "goods.book.desc": "整理《花园狩猎》开发秘话的、我人生中第一本同人志。于 Comic Market 109 发行。",
-  "p.cg.22": "「Anima Ludens（阿尼玛·卢登斯）」展览报告：通过当代艺术与独立游戏的融合，重新定义艺术与生命"
+  "p.cg.22": "「Anima Ludens（阿尼玛·卢登斯）」展览报告：通过当代艺术与独立游戏的融合，重新定义艺术与生命",
+  "l.gdsite.t": "《Garden Dash》官方网站"
 };
